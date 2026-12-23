@@ -53,6 +53,7 @@ public class User {
     @OneToMany(mappedBy = "user", cascade = CascadeType.ALL)
     private List<Booking> bookings = new ArrayList<>();
 
+    @Column(updatable = false)
     private LocalDateTime createdAt;
 
     private LocalDateTime updateAt;
